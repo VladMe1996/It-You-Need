@@ -235,7 +235,7 @@ button {
  
 }
 
-.lots__heading h2 {
+.lots__heading h3 {
   padding: 0 0 0 64px;
   width: 121px;
   height: 47px;
@@ -256,16 +256,15 @@ top: 1229px;
 }
 
 .lots__heading {
-  width: 121;
-  height: 47;
-  padding-left: 64px;
-  padding-bottom: 33px;
+  width: 121px;
+  height: 47px;
+  margin-left: 64px;
+  margin-bottom: 27px;
   font-family: Raleway;
   font-weight: 700;
-  font-style: Bold;
+  font-weight: Bold;
   font-size: 40px;
   line-height: 100%;
-  letter-spacing: 0%;
   text-transform: uppercase;
 
 
@@ -274,7 +273,6 @@ top: 1229px;
 .lots__card-list {
   list-style-type: none;
   display: flex;
-  justify-items: column;
   gap: 25px;
   width: 1076px;
   height: 563px;
@@ -347,14 +345,15 @@ top: 1229px;
  right: 40px;
 font-family: Raleway;
 font-weight: 700;
-font-style: Bold;
-font-size: 14px;
-line-height: 200%;
-letter-spacing: 0.5px;
+font-weight: Bold;
+line-height: 120%;
+font-size: 22px;
 text-transform: uppercase;
 text-decoration: underline;
 text-decoration-style: solid;
  color:white;
+ text-decoration-thickness: 1px;
+  text-underline-offset: 2.5px;
 }
 
 .text {
@@ -366,10 +365,8 @@ text-decoration-style: solid;
  right: 40px;
  font-family: Raleway;
  font-weight: 400;
- font-style: Regular;
  font-size: 20px;
  line-height: 120%;
- letter-spacing: 0%;
  color:white;
 }
 
@@ -385,10 +382,8 @@ text-decoration-style: solid;
   display: inline-block;
   font-family: Raleway;
   font-weight: 400;
-  font-style: Regular;
   font-size: 20px;
   line-height: 100%;
-  letter-spacing: 0%;
   height: 23px;
   width: 192px;
   margin-top: 30px;
@@ -436,20 +431,18 @@ div .about__logo {
 }
 
 .about__title {
-  width: 291;
-  height: 47;
+  width: 291px;
+  height: 47px;
   opacity: 1;
-  top: 3px;
-  align-content: center;
+  align-self: center;
 }
 
 .about__title h3 {
   font-family: Raleway;
   font-weight: 700;
-  font-style: Bold;
+  font-weight: Bold;
   font-size: 40px;
   line-height: 100%;
-  letter-spacing: 0%;
   text-transform: uppercase;
 }
 
@@ -458,12 +451,12 @@ div .about__logo {
   height: 312px;
   opacity: 1;
   grid-column: 2/3;
+  
 }
 
 .about__text p {
   font-family: Raleway;
   font-weight: 400;
-  font-style: Regular;
   font-size: 20px;
   line-height: 24px;
   grid-row: 2/3;
@@ -499,10 +492,8 @@ footer {
 .footer__menu-list-item {
   font-family: Raleway;
   font-weight: 400;
-  font-style: Regular;
   font-size: 18px;
   line-height: 120%;
-  letter-spacing: 0%;
   text-align: center;
 }
 
